@@ -1,1 +1,8 @@
-/.vscode
+/.vscode/
+**/target/
+*.class
+*.log
+.env
+
+# Firebase Admin SDK credentials
+*firebase-adminsdk*.json
